@@ -1,6 +1,6 @@
 <p align="center">
   <img
-    src="assets/Thumbnail%20Size%20Guide%20YouTube%20Thumbnail%20in%20Blue%20White%20Neo%20Digital%20Style%281%29.webp"
+    src="./assets/Thumbnail%20Size%20Guide%20YouTube%20Thumbnail%20in%20Blue%20White%20Neo%20Digital%20Style.png"
     width="100%"
     alt="Flowy — Everything in place. Everything in flow."
   >
