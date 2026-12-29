@@ -99,6 +99,10 @@ Features not yet included:
 
 Before public deployment, additional security, privacy, database, backup and hosting work is required.
 
+## AI Disclosure
+
+AI tools were used during parts of the development process, including brainstorming, debugging, and implementation assistance. Project direction, feature decisions, testing, and review were guided by the developer. AI-generated suggestions were evaluated and adapted as part of the development process.
+
 ---
 
 *Built with Python, Flask and an interest in making everyday business workflows easier to manage.*
