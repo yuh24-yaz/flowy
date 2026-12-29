@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="assets/flowy-banner.png" width="100%" alt="Flowy">
+</p>
 # Flowy
 
 ### A workspace for keeping small-business operations connected.
