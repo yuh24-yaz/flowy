@@ -33,6 +33,17 @@ Flowy is a small-business operations platform built to bring everyday business a
 | SQLite | Local database |
 | HTML / CSS | Interface |
 
+
+## AI Disclosure
+
+AI tools were used as development aids during the creation of Flowy, supporting parts of the development and refinement process.
+
+- AI assistance was used to support coding, debugging, and improving the user interface.
+- Project architecture, feature decisions, and implementation were reviewed and integrated by the developer.
+- Flowy's functionality is designed to support small-business operations and management.
+
+AI-assisted development does not replace developer review, testing, or responsibility for the final implementation.
+
 ## Getting started
 
 ### Requirements
@@ -103,14 +114,4 @@ Features not yet included:
 
 Before public deployment, additional security, privacy, database, backup and hosting work is required.
 
-## AI Disclosure
 
-<p align="center">
-  <img src="assets/flowy-banner.png" width="100%" alt="Flowy">
-</p>
-
-AI tools were used during parts of the development process, including brainstorming, debugging, and implementation assistance. Project direction, feature decisions, testing, and review were guided by the developer. AI-generated suggestions were evaluated and adapted as part of the development process.
-
----
-
-*Built with Python, Flask and an interest in making everyday business workflows easier to manage.*
