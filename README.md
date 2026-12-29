@@ -1,8 +1,10 @@
 <p align="center">
-  <img src="assets/flowy-banner.png" width="100%" alt="Flowy">
+  <img
+    src="assets/Thumbnail%20Size%20Guide%20YouTube%20Thumbnail%20in%20Blue%20White%20Neo%20Digital%20Style%281%29.webp"
+    width="100%"
+    alt="Flowy — Everything in place. Everything in flow."
+  >
 </p>
-# Flowy
-
 ### A workspace for keeping small-business operations connected.
 
 Flowy is a small-business operations platform built to bring everyday business activities into one place. It connects customers, products, materials, orders, production and expenses through a single workspace.
