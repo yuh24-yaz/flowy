@@ -1,0 +1,10 @@
+{% extends "base.html" %}{% block title %}Sign in{% endblock %}
+{% block auth %}
+<div class="auth-card"><a class="brand auth-brand" href="/"><span class="brand-mark">F</span><span>Flowy<small>BUSINESS WORKSPACE</small></span></a>
+<h1>Welcome back.</h1><p class="muted">Sign in to manage your business operations.</p>
+<form method="post"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+<label>Email address</label><input type="email" name="email" required autocomplete="email">
+<label>Password</label><input type="password" name="password" required autocomplete="current-password">
+<button class="btn primary full">Sign in</button></form>
+<p class="auth-foot">New to Flowy? <a href="{{ url_for('register') }}">Create a workspace</a></p></div>
+{% endblock %}
