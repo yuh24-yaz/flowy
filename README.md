@@ -101,6 +101,10 @@ Before public deployment, additional security, privacy, database, backup and hos
 
 ## AI Disclosure
 
+<p align="center">
+  <img src="assets/flowy-banner.png" width="100%" alt="Flowy">
+</p>
+
 AI tools were used during parts of the development process, including brainstorming, debugging, and implementation assistance. Project direction, feature decisions, testing, and review were guided by the developer. AI-generated suggestions were evaluated and adapted as part of the development process.
 
 ---
