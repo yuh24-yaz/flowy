@@ -1,66 +1,104 @@
-# Flowy — runnable first version
 
-Flowy is a small-business operations workspace built with Flask, SQLAlchemy and SQLite.
+# Flowy
 
-## Included
-- Business workspace registration and login
-- Tenant-scoped customer, product, material, order, production, payment and expense records
-- Order status workflow and linked production tasks
-- Material stock purchases and adjustments
-- Per-product material recipes
-- Dashboard alerts for low stock and overdue orders
-- Basic operational analytics
+### A workspace for keeping small-business operations connected.
 
-## Requirements
-- Python 3.10 or newer
-- Internet connection for the first dependency installation
+Flowy is a small-business operations platform built to bring everyday business activities into one place. It connects customers, products, materials, orders, production and expenses through a single workspace.
 
-## Run on Windows (PowerShell)
-1. Extract `Flowy.zip`.
-2. Open the extracted `flowy` folder in VS Code.
-3. Open Terminal → New Terminal.
-4. Create a virtual environment:
+---
 
-   ```powershell
-   py -m venv .venv
-   .venv\Scripts\Activate.ps1
-   ```
+## What it does
 
-5. Install dependencies:
+- **Business workspaces** — Registration, login and business-specific records.
+- **Customer management** — Maintain customer information.
+- **Product management** — Organise products and selling prices.
+- **Inventory tracking** — Record materials, purchases and stock adjustments.
+- **Order management** — Track orders and their status.
+- **Production tracking** — Connect orders with production tasks.
+- **Material recipes** — Define the materials associated with each product.
+- **Dashboard alerts** — Identify low stock and overdue orders.
+- **Operational analytics** — View basic business activity summaries.
 
-   ```powershell
-   python -m pip install -r requirements.txt
-   ```
+## Built with
 
-6. Start the app:
+| Technology | Purpose |
+|---|---|
+| Python | Application logic |
+| Flask | Web framework |
+| SQLAlchemy | Database ORM |
+| SQLite | Local database |
+| HTML / CSS | Interface |
 
-   ```powershell
-   python app.py
-   ```
+## Getting started
 
-7. Open `http://127.0.0.1:5000` in your browser and create your workspace.
+### Requirements
+- Python 3.10+
+- Internet connection for initial dependency installation
 
-## Run on macOS / Linux
+### Installation
+
+**Windows (PowerShell)**
+
+```powershell
+py -m venv .venv
+.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+python app.py
+```
+
+**macOS / Linux**
+
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 python app.py
 ```
-Then open `http://127.0.0.1:5000`.
 
-## First-use setup
-1. Register your business workspace.
-2. Add customers.
-3. Add products and selling prices.
-4. Add materials and opening stock.
-5. Add recipe lines for products.
-6. Create orders, record payments and update production.
+Open `http://127.0.0.1:5000` in your browser and register your business workspace.
 
-## Important implementation notes
-- The local database is created automatically as `instance/flowy.db`.
-- Each account belongs to a business workspace. Queries for business records are scoped to the signed-in user's business.
-- The app includes CSRF protection on POST forms and password hashing.
-- This is a local-development MVP, not a production deployment. Before public hosting, configure a strong random `SECRET_KEY`, use PostgreSQL, enable HTTPS, add backups, logging, rate limiting, email verification/password reset, and review security and privacy requirements.
-- Stock recipes are currently configuration records: order creation does not automatically reserve or consume stock. This is intentionally not automated until a reservation/consumption policy is chosen and tested. Analytics are operational summaries, not accounting or tax statements.
-- Product/order editing, multi-item order entry, exports, role-based staff permissions and automated stock reservation are not included in this first runnable version.
+## Project structure
+
+```text
+flowy/
+├── app.py
+├── requirements.txt
+├── style.css
+├── analytics.html
+└── templates/
+    ├── base.html
+    ├── dashboard.html
+    ├── customers.html
+    ├── products.html
+    ├── inventory.html
+    ├── orders.html
+    ├── production.html
+    ├── expenses.html
+    └── ...
+```
+
+## Implementation notes
+
+- SQLite database is created automatically at `instance/flowy.db`.
+- Business records are scoped to the signed-in user's workspace.
+- Passwords are hashed.
+- CSRF protection is included for POST forms.
+- Product recipes currently store configuration information; stock is not automatically reserved or consumed when orders are created.
+- Analytics are operational summaries, not accounting or tax statements.
+
+## Current limitations
+
+This is an early runnable version intended for local development.
+
+Features not yet included:
+- Product and order editing
+- Multi-item order entry
+- Data exports
+- Staff roles and permissions
+- Automated stock reservation
+
+Before public deployment, additional security, privacy, database, backup and hosting work is required.
+
+---
+
+*Built with Python, Flask and an interest in making everyday business workflows easier to manage.*
